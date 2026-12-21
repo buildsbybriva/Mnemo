@@ -1,0 +1,6 @@
+.env
+runs/
+*.mp4
+*.pt
+*.swp
+*.swp
